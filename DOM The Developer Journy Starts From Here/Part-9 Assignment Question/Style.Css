@@ -1,0 +1,32 @@
+body {
+
+    background-color: #333;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+
+.Box {
+    margin: 30px auto;
+    border: 2px solid white;
+    width: 200px;
+    height: 200px;
+    background-color: greenyellow;
+    border-radius: 20px;
+
+}
+
+
+
+#div_1 {
+    height: 200px;
+    overflow-y: scroll;
+}
+
+
+h2 {
+    color: white;
+    text-align: center;
+}

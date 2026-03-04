@@ -1,0 +1,25 @@
+.BOX {
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin: 30px auto;
+}
+
+button {
+    cursor: pointer;
+    margin: 50px 0px 0px 90px;
+    text-align: center;
+    font-weight: 500;
+    font-family: monospace;
+    font-size: 17px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: yellow;
+}
+
+h1 {
+    display: inline;
+    letter-spacing: 2px;
+    padding: 8px;
+}

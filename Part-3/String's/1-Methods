@@ -1,0 +1,83 @@
+// Methods - actions that can be performed on objects 
+
+// stringName.method_name()
+
+let str = '   Hello   ';
+
+// -----------------------------------------------------------------------------
+
+
+// 1 : trim method ⭐ - Trims whitespaces from both ends of string & return a new one.... / Creat new String / No change in current str
+console.log(str.trim()); // Hello
+
+
+// -------------------------------------------------------------------------------
+
+// 2 : toUpperCase() & toLowerCase() 💓
+let name = "Krishna";
+console.log(name.toUpperCase()); // KRISHNA
+let surname = "SHARMA";
+console.log(surname.toLowerCase()); // sharma
+
+
+// -------------------------------------------------------------------------------- 🔥
+
+// string Methods with Arguments : Return Value Methods
+// --------------------------------------------------//
+
+// What is a Argument ?
+// Argument is  some value that we pass to the method : So it return value
+
+// string_name.method_name(argument)
+
+// 3 : indexOf 🦊
+
+let Word = "I Love Coding";
+console.log(Word.indexOf('L')); // 0
+console.log(indexOf('L')) // 2
+console.log(indexOf('J')) // -1 : if not the -1 Dega....
+
+// ----------------------------------------------------------------------------------
+
+// 4 : Method Chaining ! 📚
+
+let Greet = '   hello   ';
+let newstring = Greet.trim();
+// first we are triming
+console.log(newstring);
+// then we are making to upper case
+console.log(newstring.toUpperCase());
+        
+
+// this is how chaining looks like !
+let Greet = '   hello   ';
+console.log(Greet.trim().toUpperCase());
+
+// ------------------------------------------------------------------------------------
+
+// 4 String Slicing ! : value access methods 💪
+let name = "hello";
+console.log(name.slice(0)) // hello
+console.log(name.slice(1)) // ello
+console.log(name.slice(-1)) // o
+
+
+// ------------------------------------------------------------------------------------- 
+
+
+// 5 Replace method : replacing old value with new value ! 
+let name = "hello";
+console.log(name.replace('h','k')); // kello
+console.log(name.replace('old_value','new_value')); // syntax bolte 🔥👽
+
+let word = "i love coding javascript";
+console.log(word.replace("javascript","python")) // i love coding python 
+console.log(word.replace("love","do")) // i do coding javascript
+
+
+// ---------------------------------------------------------------------------------------
+
+// 6 : Repeat Method 🧠
+
+let multiply = "K ";
+console.log(multiply.repeat(3)); // K K K
